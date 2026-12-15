@@ -6,6 +6,7 @@ import { initPerfilModule } from './perfil.js';
 import { initCifrasModule } from './cifras.js';
 import { initGruposModule } from './grupos.js';
 import { initPracticeTimer } from './cronometro.js';
+import { initBackupModule } from './backup.js';
 
 const isDashboardPage = Boolean(document.getElementById('aluno-view'));
 const isAuthPage = Boolean(document.getElementById('login-form'));
@@ -309,5 +310,6 @@ function setupNavigationAndViews(profile) {
   initMateriaisModule(profile);
   initCifrasModule(profile);
   initGruposModule(profile);
+  initBackupModule(profile);
   initPerfilModule(profile);
 }

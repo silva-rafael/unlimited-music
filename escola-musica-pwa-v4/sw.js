@@ -1,4 +1,4 @@
-const CACHE_NAME = 'unlimited-musica-v5';
+const CACHE_NAME = 'unlimited-musica-v6';
 
 const APP_SHELL_ASSETS = [
   './',
@@ -15,6 +15,7 @@ const APP_SHELL_ASSETS = [
   './js/cifras.js',
   './js/grupos.js',
   './js/cronometro.js',
+  './js/backup.js',
   './js/perfil.js',
   './assets/icon-192.png',
   './assets/icon-512.png',
