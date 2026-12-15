@@ -7,7 +7,7 @@
     "dev": "node server.js",
     "start": "node server.js",
     "build": "node --check server.js",
-    "lint": "node --check server.js && node --check escola-musica-pwa-v4/js/supabase-client.js && node --check escola-musica-pwa-v4/js/auth.js && node --check escola-musica-pwa-v4/js/alunos.js && node --check escola-musica-pwa-v4/js/pagamentos.js && node --check escola-musica-pwa-v4/js/materiais.js && node --check escola-musica-pwa-v4/js/cifras.js && node --check escola-musica-pwa-v4/js/grupos.js && node --check escola-musica-pwa-v4/js/cronometro.js && node --check escola-musica-pwa-v4/js/backup.js && node --check escola-musica-pwa-v4/js/perfil.js"
+    "lint": "node --check server.js && node --check escola-musica-pwa-v4/supabase/import-backup.mjs && node --check escola-musica-pwa-v4/js/supabase-client.js && node --check escola-musica-pwa-v4/js/auth.js && node --check escola-musica-pwa-v4/js/alunos.js && node --check escola-musica-pwa-v4/js/pagamentos.js && node --check escola-musica-pwa-v4/js/materiais.js && node --check escola-musica-pwa-v4/js/cifras.js && node --check escola-musica-pwa-v4/js/grupos.js && node --check escola-musica-pwa-v4/js/cronometro.js && node --check escola-musica-pwa-v4/js/backup.js && node --check escola-musica-pwa-v4/js/perfil.js"
   },
   "dependencies": {
     "express": "^5.3.0"
